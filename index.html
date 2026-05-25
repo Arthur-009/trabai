@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Academia</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="login-page">
+        <div class="login-shell">
+            <div class="login-card centered-card">
+                <div class="gym-brand">
+                    <span class="brand-mark">🏋️</span>
+                    <span>GymFit</span>
+                </div>
+                <div class="login-card-header">
+                    <p class="small-label">Acesso ao treino</p>
+                    <h2>Faça login e comece a treinar</h2>
+                    <p>Entre com seu e-mail ou usuário para acessar seu plano fitness.</p>
+                </div>
+
+                <div id="message-box" class="message-box visually-hidden"></div>
+
+                <form id="login-form" class="login-form">
+                    <div class="field-group">
+                        <label for="username">E-mail ou usuário</label>
+                        <input type="text" id="username" name="username" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="password">Senha</label>
+                        <input type="password" id="password" name="password" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember">
+                            Lembrar-me
+                        </label>
+                        <a href="#" class="forgot-link">Esqueceu a senha?</a>
+                    </div>
+
+                    <button type="submit">Entrar</button>
+                </form>
+
+                <div class="divider"><span>ou</span></div>
+
+                <div class="social-login">
+                    <button id="google-login" class="social-button google" type="button">Entrar com Google</button>
+                    <button id="apple-login" class="social-button apple" type="button">Entrar com Apple</button>
+                </div>
+
+                <p class="help-text">Não possui conta? <a id="request-access" href="#">Solicitar acesso</a></p>
+                <p class="form-note">Ao continuar, você concorda com os <a href="#">Termos de uso</a> e a <a href="#">Política de Privacidade</a>.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

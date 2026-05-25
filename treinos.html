@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Treinos | GymFit</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="dashboard.js" defer></script>
+</head>
+<body>
+    <div class="dashboard-page">
+        <header class="dashboard-header">
+            <div class="gym-brand">
+                <span class="brand-mark">🏋️</span>
+                GymFit
+            </div>
+            <div class="welcome-panel">
+                <p class="small-label">Painel de treinos</p>
+                <h1>Você está pronto para avançar.</h1>
+                <p>Escolha entre treinos guiados ou um plano de alimentação personalizado para hoje.</p>
+            </div>
+        </header>
+
+        <section class="dashboard-grid">
+            <article class="dashboard-card">
+                <h2>Plano de treino</h2>
+                <p>Treinos criados para força, resistência e definição.</p>
+                <ul class="option-list">
+                    <li><strong>Treino de força:</strong> 4 séries de musculação</li>
+                    <li><strong>HIIT:</strong> cardio intenso e definição</li>
+                    <li><strong>Recuperação:</strong> alongamento e mobilidade</li>
+                </ul>
+                <button id="open-workouts" class="card-button">Abrir treinos</button>
+                <div id="workout-details" class="details-panel hidden">
+                    <h3>Treinos disponíveis</h3>
+                    <ul class="option-list">
+                        <li><strong>Full body:</strong> 45 minutos, foco em técnica</li>
+                        <li><strong>Cardio:</strong> 30 minutos de corrida e escada</li>
+                        <li><strong>Força:</strong> treino de pernas e core</li>
+                    </ul>
+                    <button class="secondary-button" data-target="more-workout-options">Mais opções</button>
+                    <div id="more-workout-options" class="extra-options hidden">
+                        <ul class="option-list">
+                            <li><strong>Treino VIP:</strong> agendamento com personal</li>
+                            <li><strong>Desafio de 7 dias:</strong> aumento gradual de intensidade</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dashboard-card accent-card">
+                <h2>Plano de alimentação</h2>
+                <p>Refeições balanceadas para manter energia e massa magra.</p>
+                <ul class="option-list">
+                    <li><strong>Café da manhã:</strong> proteína e carboidrato saudável</li>
+                    <li><strong>Almoço:</strong> fonte de fibra e legumes</li>
+                    <li><strong>Jantar:</strong> leve e nutritivo</li>
+                </ul>
+                <button id="open-nutrition" class="card-button ghost">Abrir alimentação</button>
+                <div id="nutrition-details" class="details-panel hidden">
+                    <h3>Opções de refeição</h3>
+                    <ul class="option-list">
+                        <li><strong>Plano de massa:</strong> 5 refeições ricas em proteína</li>
+                        <li><strong>Plano de corte:</strong> 4 refeições com déficit calórico</li>
+                        <li><strong>Plano vegano:</strong> proteínas vegetais e gorduras boas</li>
+                    </ul>
+                    <button class="secondary-button" data-target="more-nutrition-options">Mais opções</button>
+                    <div id="more-nutrition-options" class="extra-options hidden">
+                        <ul class="option-list">
+                            <li><strong>Suplementação:</strong> whey, creatina e BCAA</li>
+                            <li><strong>Lanches:</strong> shakes e snacks funcionais</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="dashboard-info">
+            <div class="info-item">
+                <p class="info-label">Meta semanal</p>
+                <h3>3 treinos + 5 refeições saudáveis</h3>
+            </div>
+            <div class="info-item">
+                <p class="info-label">Dica do dia</p>
+                <p>Mantenha a hidratação, escolha boas proteínas e respeite o descanso entre séries.</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
